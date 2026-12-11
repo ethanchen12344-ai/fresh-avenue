@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <meta name="description" content="Fresh Avenue — thoughtfully selected fresh food and everyday essentials.">
+  <title>Fresh Avenue — A fresher way to shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little fresher, every day <span>✳</span> Fresh finds for your table</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Fresh Avenue home"><span class="brand-mark">f.</span><span>fresh avenue<small>GOOD FOOD. GOOD EVERYDAY.</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#shop" data-i18n="shop">Shop</a><a href="#story" data-i18n="story">Our story</a><a href="#delivery" data-i18n="delivery">Delivery</a></nav>
+    <div class="header-actions">
+      <label class="language-select"><span class="sr-only">Language</span><select id="language"><option value="en">EN</option><option value="zh-TW">繁體</option><option value="zh-CN">简体</option></select></label>
+      <button class="cart-button" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow" data-i18n="heroEyebrow">THE GOODNESS OF EVERYDAY</p><h1 data-i18n="heroTitle">A fresher way<br>to <em>everyday.</em></h1><p class="hero-description" data-i18n="heroText">Thoughtfully selected food and everyday essentials, brought a little closer to home.</p><a class="button button-dark" href="#shop" data-i18n="shopNow">Explore the shop <span>↗</span></a><div class="hero-note"><span class="note-dot"></span><span data-i18n="heroNote">Good things start with fresh.</span></div></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1300&q=85" alt="A colourful selection of fresh market produce"><div class="image-caption"><span>01 / FRESH PICKS</span><span>Selected with care</span></div></div>
+      <div class="hero-side-label">FRESHNESS, IN SEASON · EST. 2026</div>
+    </section>
+    <section class="category-section" id="shop"><div class="section-heading"><div><p class="eyebrow" data-i18n="browse">BROWSE THE GOOD STUFF</p><h2 data-i18n="shopByCategory">Shop by category</h2></div><p data-i18n="categoryIntro">Everyday favourites, thoughtfully brought together.</p></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Fruit & Vegetables"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=900&q=85" alt="Fresh fruit"><span class="category-number">01</span><span class="category-name" data-i18n="fruit">Fruit & vegetables</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Meat"><img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=900&q=85" alt="Fresh meat"><span class="category-number">02</span><span class="category-name" data-i18n="meat">Quality meat</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Seafood"><img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=900&q=85" alt="Fresh seafood"><span class="category-number">03</span><span class="category-name" data-i18n="seafood">Fresh seafood</span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Wellness"><img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=900&q=85" alt="Healthy ingredients"><span class="category-number">04</span><span class="category-name" data-i18n="wellness">Health & wellness</span><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+    <section class="products-section"><div class="section-heading product-heading"><div><p class="eyebrow" data-i18n="marketEdit">THE MARKET EDIT</p><h2 data-i18n="popularPicks">A few good picks.</h2></div><div class="product-controls"><label class="search-box"><span>⌕</span><input id="product-search" type="search" placeholder="Find something fresh…" aria-label="Search products"></label><select id="category-filter" aria-label="Filter by category"><option value="all">All categories</option><option>Fruit & Vegetables</option><option>Meat</option><option>Seafood</option><option>Wellness</option></select></div></div><div class="product-grid" id="product-grid"></div><p class="demo-note" id="demo-note">Sample products shown for the website preview. Prices and availability can be edited in the admin dashboard once connected.</p></section>
+    <section class="story-section" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Fresh ingredients arranged for a meal"></div><div class="story-copy"><p class="eyebrow" data-i18n="ourPhilosophy">OUR PHILOSOPHY</p><h2 data-i18n="storyTitle">A little more care<br>in every choice.</h2><p data-i18n="storyText">We believe good everyday food should feel simple to find. Fresh Avenue brings together the things you love, with quality and convenience at the heart of every visit.</p><a href="#shop" class="text-link" data-i18n="discover">Discover Fresh Avenue ↗</a></div></section>
+    <section class="delivery-strip" id="delivery"><div><p class="eyebrow" data-i18n="closeToHome">FRESH, CLOSER TO HOME</p><h2 data-i18n="deliveryTitle">Your everyday essentials,<br>on your doorstep.</h2></div><div class="delivery-details"><p data-i18n="deliveryText">Delivery and pickup options are being prepared. We'll share service areas and delivery times here once they're confirmed.</p><span class="delivery-pill">DELIVERY · PICKUP</span></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">f.</span><span>fresh avenue<small>GOOD FOOD. GOOD EVERYDAY.</small></span></a><p>© 2026 Fresh Avenue. Made for everyday.</p><a href="admin.html" class="admin-link">Store admin ↗</a></footer>
+  <div class="cart-overlay" id="cart-overlay" hidden><aside class="cart-drawer" aria-label="Shopping cart"><div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button id="close-cart" class="icon-button" aria-label="Close cart">×</button></div><div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is waiting for something fresh.</p></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div><p>Delivery and payment will be available once checkout is connected.</p><button class="button button-dark checkout-button" disabled>Checkout coming soon</button></div></aside></div>
+  <script src="app.js"></script>
+</body></html>
